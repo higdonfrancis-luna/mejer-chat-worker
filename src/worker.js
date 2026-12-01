@@ -442,7 +442,8 @@ Source: Central Family Care Website Chat
         },
         body: JSON.stringify({
           model: 'gpt-6.2-sol',
-          max_tokens: 1024,
+          max_completion_tokens: 2048,
+          reasoning_effort: 'low',
           messages
         })
       });
